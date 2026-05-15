@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Graduation Ceremony Invitation — FPT Polytechnic College">
+    <title>Thư Mời · Lễ Tốt Nghiệp 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- ===== ENVELOPE SPLASH SCREEN ===== -->
+    <div id="splash" class="splash">
+        <div class="splash-card">
+
+            <div class="splash-ornament" aria-hidden="true">
+                <span class="sorn-line"></span>
+                <i class="fa-solid fa-envelope-open-text sorn-icon"></i>
+                <span class="sorn-line"></span>
+            </div>
+
+            <p class="splash-eyebrow">FPT Polytechnic College</p>
+            <h1 class="splash-title">Lễ Tốt Nghiệp<br><span>2026</span></h1>
+            <p class="splash-name">Chu Văn Thái Bảo</p>
+
+            <div class="splash-divider"></div>
+
+            <div class="splash-notice">
+                <i class="fa-solid fa-camera-retro notice-icon"></i>
+                <p>Đừng quên chụp ảnh thật nhiều,<br>chia sẻ lên <strong>Facebook</strong> &amp;
+                    <strong>Instagram</strong> nhé! 📸
+                </p>
+            </div>
+
+            <button id="open-btn" class="open-btn" onclick="openInvitation()">
+                <i class="fa-solid fa-envelope-open"></i>
+                Mở Thư Mời
+            </button>
+
+            <p class="splash-hint">Nhấn để xem chi tiết sự kiện</p>
+        </div>
+    </div>
+
+    <!-- ===== MAIN INVITATION ===== -->
+    <main id="top" class="page-wrap">
+
+        <!-- ===== HERO ===== -->
+        <section class="hero reveal" id="sec-hero">
+            <div class="hero-card">
+
+                <div class="hero-top-bar">
+                    <span class="bar-line"></span>
+                    <i class="fa-solid fa-graduation-cap bar-icon"></i>
+                    <span class="bar-line"></span>
+                </div>
+
+                <p class="school-tag">FPT Polytechnic College</p>
+
+                <div class="chip">
+                    <span class="chip-dot"></span>
+                    GRADUATION CEREMONY &nbsp;·&nbsp; 2026
+                </div>
+
+                <div class="invite-block">
+                    <p class="invite-pre">Trân trọng kính mời</p>
+                    <h2 class="recipient">Các bạn yêu quý</h2>
+                    <p class="invite-mid">đến tham dự</p>
+                </div>
+
+                <h1 class="main-title">Lễ Tốt Nghiệp</h1>
+
+                <div class="gold-rule">
+                    <span class="gr-line"></span>
+                    <i class="fa-solid fa-award gr-icon"></i>
+                    <span class="gr-line"></span>
+                </div>
+
+                <div class="grad-block">
+                    <p class="grad-of">Sinh Viên Tốt Nghiệp</p>
+                    <p class="grad-name">Chu Văn Thái Bảo</p>
+                    <div class="grad-meta">
+                        <span><i class="fa-solid fa-building-columns"></i> FPT Polytechnic College</span>
+                        <span class="meta-sep">·</span>
+                        <span><i class="fa-solid fa-code"></i> Web Programming</span>
+                    </div>
+                </div>
+
+                <div class="hero-bottom-dots" aria-hidden="true">
+                    <span class="dot-sm"></span>
+                    <span class="dot-md"></span>
+                    <span class="dot-sm"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Information Event ===== -->
+        <section class="details reveal" id="sec-details">
+            <h2 class="sec-title">
+                <i class="fa-regular fa-calendar-days"></i>
+                Thông Tin Sự Kiện
+            </h2>
+            <div class="details-grid">
+
+                <div class="detail-card">
+                    <div class="dc-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <div class="dc-body">
+                        <h3>Ngày Tổ Chức</h3>
+                        <p class="dc-primary">Thứ 5, 21/05/2026</p>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="dc-icon"><i class="fa-regular fa-clock"></i></div>
+                    <div class="dc-body">
+                        <h3>Thời Gian</h3>
+                        <p class="dc-primary">Đón khách: <strong>14:00</strong></p>
+                        <p class="dc-secondary">Khai mạc: <strong>14:30</strong></p>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="dc-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="dc-body">
+                        <h3>Địa Điểm</h3>
+                        <p class="dc-primary">Trung tâm Hội nghị Quốc gia</p>
+                        <p class="dc-secondary">Đại lộ Thăng Long, Nam Từ Liêm, Hà Nội</p>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="dc-icon"><i class="fa-solid fa-shirt"></i></div>
+                    <div class="dc-body">
+                        <h3>Trang Phục</h3>
+                        <p class="dc-primary">Diện lộng lẫy</p>
+                        <p class="dc-secondary">Mặc đồ đi quẩy</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== Maps ===== -->
+        <section class="map-section reveal" id="sec-map">
+            <h2 class="sec-title">
+                <i class="fa-solid fa-map-location-dot"></i>
+                Bản Đồ Hướng Dẫn
+            </h2>
+            <div class="map-card">
+                <div class="venue-row">
+                    <div class="venue-pin">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <div>
+                        <p class="venue-name">Trung tâm Hội nghị Quốc gia Việt Nam</p>
+                        <p class="venue-addr">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Đại lộ Thăng Long, Mễ Trì, Nam Từ Liêm, Hà Nội
+                        </p>
+                    </div>
+                </div>
+
+                <div class="map-embed">
+                    <iframe title="Vietnam National Convention Center Map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.4925824584286!2d105.78363717596001!3d21.012975988319694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab53a067a909%3A0x6d9e0af043697de5!2sVietnam%20National%20Convention%20Center!5e0!3m2!1svi!2svn!4v1715700000000!5m2!1svi!2svn"
+                        width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div class="map-actions">
+                    <a id="btn-directions"
+                        href="https://maps.google.com/?q=Vietnam+National+Convention+Center,+Me+Tri,+Nam+Tu+Liem,+Ha+Noi"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        <i class="fa-solid fa-diamond-turn-right"></i>
+                        Chỉ đường Google Maps
+                    </a>
+                    <a id="btn-copy" href="#" class="btn btn-ghost" onclick="copyAddress(event)">
+                        <i class="fa-regular fa-copy"></i>
+                        Sao chép địa chỉ
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="footer reveal" id="sec-footer">
+            <div class="footer-card">
+                <div class="footer-seal-top" aria-hidden="true">
+                    <span class="seal-line"></span>
+                    <i class="fa-solid fa-certificate seal-icon"></i>
+                    <span class="seal-line"></span>
+                </div>
+
+                <h2 class="footer-heading">Rất mong được đón tiếp!</h2>
+                <p class="footer-msg">
+                    Sự hiện diện của bạn là niềm vinh hạnh và là nguồn động viên<br class="br-hide">
+                    to lớn cho chặng đường tiếp theo của mình.
+                </p>
+
+                <div class="footer-divider"></div>
+
+                <p class="contact-label">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Xác nhận tham dự trước ngày&nbsp;<strong>20/05/2026</strong>
+                </p>
+
+                <div class="contact-list">
+                    <a href="tel:0965389313" class="contact-item">
+                        <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                        0965-389-313
+                    </a>
+                    <a href="mailto:chuvanthaibao04@gmail.com" class="contact-item">
+                        <span class="contact-icon"><i class="fa-regular fa-envelope"></i></span>
+                        chuvanthaibao04@gmail.com
+                    </a>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <button id="scroll-top" class="scroll-top-btn" aria-label="Scroll to top" onclick="scrollToTop()">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
