@@ -611,7 +611,8 @@ img {
 }
 
 .contact-item {
-    display: inline-flex;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
     gap: 10px;
     font-size: 0.88rem;
